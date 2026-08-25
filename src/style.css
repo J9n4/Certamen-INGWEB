@@ -232,6 +232,88 @@ nav a.active {
 	background: #e64a19;
 }
 
+.contacto {
+	display: grid;
+	grid-template-columns: 1fr 1.2fr;
+	gap: 2rem;
+	padding: 3rem clamp(1rem, 6vw, 6rem);
+}
+
+.contacto-info {
+	align-self: start;
+}
+
+.contacto-info h2 {
+	margin: 0 0 1.5rem;
+	color: var(--verde);
+}
+
+.lista-contacto {
+	display: grid;
+	gap: 1rem;
+}
+
+.formulario {
+	display: grid;
+	gap: 1rem;
+}
+
+.campo {
+	display: grid;
+	gap: 0.5rem;
+	text-align: left;
+}
+
+.campo label {
+	font-weight: 700;
+	color: var(--texto);
+}
+
+input,
+textarea {
+	width: 100%;
+	padding: 0.85rem 1rem;
+	border: 1px solid #dfe7df;
+	border-radius: 0.9rem;
+	font: inherit;
+	background: #fff;
+}
+
+textarea {
+	min-height: 120px;
+	resize: vertical;
+}
+
+.mensaje-error {
+	padding: 0.75rem 1rem;
+	border-radius: 0.8rem;
+	background: #fdecea;
+	color: #a33a2f;
+}
+
+.mensaje-error ul {
+	margin: 0;
+	padding-left: 1.2rem;
+}
+
+.mensaje-exito {
+	padding: 1rem 1.25rem;
+	border-radius: 1rem;
+	background: var(--verde-claro);
+	border: 1px solid rgba(47, 125, 50, 0.18);
+	color: var(--texto);
+	text-align: left;
+}
+
+.mensaje-exito h3 {
+	margin: 0 0 0.75rem;
+	color: var(--verde);
+}
+
+.mensaje-exito p {
+	margin: 0.25rem 0;
+}
+
 .fruit-grid,
 .fruits-container {
 	display: grid;
