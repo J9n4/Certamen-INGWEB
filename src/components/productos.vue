@@ -12,6 +12,7 @@ const productos = [
 ]
 
 const mostrarSoloDisponibles = ref(true)
+const productoSeleccionado = ref('')
 
 const productosFiltrados = computed(() => {
   if (mostrarSoloDisponibles.value) {
@@ -20,6 +21,10 @@ const productosFiltrados = computed(() => {
 
   return productos
 })
+
+const manejarInteres = (nombreProducto) => {
+  productoSeleccionado.value = nombreProducto
+}
 </script>
 
 <template>
@@ -36,8 +41,17 @@ const productosFiltrados = computed(() => {
       </label>
     </div>
 
+    <div v-if="productoSeleccionado" class="mensaje-seleccion">
+      Has manifestado interés por: <strong>{{ productoSeleccionado }}</strong>
+    </div>
+
     <div v-if="productosFiltrados.length" class="fruit-grid">
-      <ProductoCard v-for="producto in productosFiltrados" :key="producto.nombre" :producto="producto" />
+      <ProductoCard
+        v-for="producto in productosFiltrados"
+        :key="producto.nombre"
+        :producto="producto"
+        @interes="manejarInteres"
+      />
     </div>
 
     <div v-else class="mensaje-vacio">
@@ -45,5 +59,3 @@ const productosFiltrados = computed(() => {
     </div>
   </section>
 </template>
-
-#Se creo un filtro el cual muestra la disponibilidad de los productos, si el usuario desea ver solo los productos disponibles o todos los productos.

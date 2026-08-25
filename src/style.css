@@ -206,6 +206,32 @@ nav a.active {
 	text-align: center;
 }
 
+.mensaje-seleccion {
+	margin-bottom: 1.5rem;
+	padding: 1rem 1.25rem;
+	border-radius: 1rem;
+	background: var(--verde-claro);
+	border: 1px solid rgba(47, 125, 50, 0.15);
+	color: var(--verde);
+	font-weight: 700;
+}
+
+.btn-producto {
+	display: inline-block;
+	margin-top: 1rem;
+	padding: 0.7rem 1rem;
+	border: none;
+	border-radius: 999px;
+	background: var(--coral);
+	color: var(--blanco);
+	font-weight: 700;
+	cursor: pointer;
+}
+
+.btn-producto:hover {
+	background: #e64a19;
+}
+
 .fruit-grid,
 .fruits-container {
 	display: grid;
