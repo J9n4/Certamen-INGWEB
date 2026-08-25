@@ -32,7 +32,7 @@ const emit = defineEmits(['seleccionar'])
     <div class="card" aria-label="Presentación de productos">
       <h3>Elegancia y funcionalidad</h3>
       <p>Productos seleccionados para acompañar tu día a día con estilo y valor.</p>
-      <strong>+1.200 clientes</strong>
+      <strong>+1.200 clientes y Satisfechos</strong>
     </div>
   </section>
 </template>
