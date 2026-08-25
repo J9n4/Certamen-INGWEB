@@ -17,3 +17,4 @@ const productores = [
     </div>
   </section>
 </template>
+#se creo un componente aparte para poder dividir las los props y asi poder hacerlo mas sencillo de leer.
