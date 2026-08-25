@@ -18,7 +18,6 @@ body {
 	background: #fffdf7;
 }
 
-/* Componente 1: encabezado */
 .header,
 header {
 	display: flex;
@@ -48,11 +47,11 @@ nav a {
 	text-decoration: none;
 }
 
-nav a:hover {
+nav a:hover,
+nav a.active {
 	color: var(--coral);
 }
 
-/* Componente 2: sección principal */
 .hero {
 	display: grid;
 	grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -74,6 +73,16 @@ nav a:hover {
 	line-height: 1.7;
 }
 
+.eyebrow {
+	display: inline-block;
+	margin: 0 0 0.75rem;
+	color: var(--verde);
+	font-size: 0.8rem;
+	font-weight: 800;
+	letter-spacing: 0.12em;
+	text-transform: uppercase;
+}
+
 .btn {
 	display: inline-block;
 	padding: .8rem 1.4rem;
@@ -91,7 +100,75 @@ nav a:hover {
 	transform: translateY(-2px);
 }
 
-/* Componente 3: tarjetas de frutas */
+.acciones {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 1rem;
+	margin-top: 1.5rem;
+}
+
+.beneficios {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.75rem;
+	list-style: none;
+	padding: 0;
+	margin: 1.5rem 0 0;
+}
+
+.beneficios li {
+	padding: 0.5rem 0.9rem;
+	border-radius: 999px;
+	background: var(--verde-claro);
+	color: var(--texto);
+	font-weight: 600;
+}
+
+.card {
+	padding: 1.5rem;
+}
+
+.card h3 {
+	color: var(--verde);
+	margin-bottom: 0.75rem;
+}
+
+.card strong {
+	display: inline-block;
+	margin-top: 1rem;
+	color: var(--coral);
+	font-size: 1.1rem;
+}
+
+.fruit-card .contenido {
+	padding: 1rem 0.75rem 1.25rem;
+	text-align: left;
+}
+
+.fruit-card .categoria {
+	display: inline-block;
+	margin-bottom: 0.5rem;
+	padding: 0.3rem 0.7rem;
+	border-radius: 999px;
+	background: var(--verde-claro);
+	color: var(--verde);
+	font-size: 0.72rem;
+	font-weight: 700;
+	text-transform: uppercase;
+	letter-spacing: 0.06em;
+}
+
+.fruit-card h3 {
+	margin: 0 0 0.6rem;
+	color: var(--verde);
+}
+
+.fruit-card p {
+	margin: 0.3rem 0;
+	color: var(--texto);
+	line-height: 1.5;
+}
+
 .fruit-grid,
 .fruits-container {
 	display: grid;
@@ -135,7 +212,6 @@ nav a:hover {
 	margin: 0 .75rem 1rem;
 }
 
-/* Componente 4: pie de página */
 .footer,
 footer {
 	padding: 2rem 1rem;

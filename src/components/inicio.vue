@@ -1,20 +1,25 @@
 <script setup>
+const emit = defineEmits(['seleccionar'])
 </script>
+
 <template>
-  <section class="inicio">
-    <div class="contenido">
+  <section class="hero">
+    <div>
       <p class="eyebrow">Bienvenidos a Mercado Ñuble Digital</p>
       <h1>Tienda Online</h1>
-      <p class="descripcion">
-        En nuestra tienda encontrarás productos de calidad, diseño moderno y una
-        experiencia de compra fácil, segura y agradable.
+      <p>
+        Descubre una experiencia de compra moderna, segura y cercana, pensada para
+        conectar a productores y consumidores con productos de calidad, diseño y
+        confianza.
       </p>
-      <nav class="navegacion" aria-label="Navegación de la página">
-        <a href="#productos" class="enlace">Productos</a>
-        <a href="#contacto" class="enlace">Contacto</a>
-      </nav>
+
       <div class="acciones">
-        <a href="#productos" class="btn btn-primary">Ver productos</a>
+        <button class="btn" type="button" @click="emit('seleccionar', 'productos')">
+          Ver productos
+        </button>
+        <button class="btn" type="button" @click="emit('seleccionar', 'contactos')">
+          Contáctanos
+        </button>
       </div>
 
       <ul class="beneficios">
@@ -24,16 +29,10 @@
       </ul>
     </div>
 
-    <div class="visual" aria-label="Presentación de productos">
-      <div class="tarjeta principal">
-        <span class="etiqueta">Nuevo</span>
-        <h2>Elegancia y funcionalidad</h2>
-        <p></p>
-      </div>
-      <div class="tarjeta mini">
-        <strong>+1.200</strong>
-        <span>clientes que apoyan esta pagina</span>
-      </div>
+    <div class="card" aria-label="Presentación de productos">
+      <h3>Elegancia y funcionalidad</h3>
+      <p>Productos seleccionados para acompañar tu día a día con estilo y valor.</p>
+      <strong>+1.200 clientes</strong>
     </div>
   </section>
 </template>
