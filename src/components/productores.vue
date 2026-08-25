@@ -1,8 +1,20 @@
 <script setup>
 const productores = [
-  { nombre: 'Agricultura Ñuble', descripcion: 'Productores locales comprometidos con la calidad y la sostenibilidad.' },
-  { nombre: 'Bodega Natural', descripcion: 'Especialistas en productos artesanales y de temporada.' },
-  { nombre: 'Hogar Creativo', descripcion: 'Ideales para quienes buscan soluciones prácticas y modernas.' }
+  {
+    nombre: 'Agricultura Ñuble',
+    descripcion: 'Productores locales comprometidos con la calidad y la sostenibilidad.',
+    imagen: 'https://concepto.de/wp-content/uploads/2014/09/agricultura-e1551193452226.jpg'
+  },
+  {
+    nombre: 'Bodega Natural',
+    descripcion: 'Especialistas en productos artesanales y de temporada.',
+    imagen: 'https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=80'
+  },
+  {
+    nombre: 'Hogar Creativo',
+    descripcion: 'Ideales para quienes buscan soluciones prácticas y modernas.',
+    imagen: 'https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=900&q=80'
+  }
 ]
 </script>
 
@@ -10,7 +22,7 @@ const productores = [
   <section>
     <div class="fruits-container">
       <article v-for="productor in productores" :key="productor.nombre" class="card">
-        <img src="https://images.unsplash.com/photo-1464226184884-fa52ac9c1c4a?auto=format&fit=crop&w=900&q=80" alt="Productor" />
+        <img :src="productor.imagen" :alt="`Imagen de ${productor.nombre}`" />
         <h3>{{ productor.nombre }}</h3>
         <p>{{ productor.descripcion }}</p>
       </article>
