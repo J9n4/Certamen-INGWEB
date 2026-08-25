@@ -21,3 +21,14 @@ Esto permite reutilizar el mismo bloque visual para todos los productos sin crea
 
 ### Catálogo implementado
 El catálogo incluye 6 productos y cubre al menos 3 comunas distintas de Ñuble: Chillán, Bulnes y San Carlos (además de Yungay en una de las ofertas).
+
+
+## Parte C - Listas y Condicionales
+
+Se creo la Condicional la cual se usa en los productos y hace la funcion la cual muestra o no si los tipos de frutas adherentes estan disponibles o no en el caso.
+
+## Parte D -Comunicacion mediente Emit
+
+## Parte E -Formulario y validacion
+
+## Parte F -Diseño y Presentacion

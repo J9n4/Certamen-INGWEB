@@ -12,7 +12,7 @@ const emit = defineEmits(['interes'])
 <template>
   <article class="fruit-card card">
     <img
-      src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=900&q=80"
+      :src="props.producto.imagen"
       :alt="props.producto.nombre"
     />
     <div class="contenido">
