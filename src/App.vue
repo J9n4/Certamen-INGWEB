@@ -1,31 +1,15 @@
 <script setup>
-import { RouterLink, RouterView } from 'vue-router'
-
-const menu = [
-  { label: 'Inicio', to: '/' },
-  { label: 'Productos', to: '/productos' },
-  { label: 'Productores', to: '/productores' },
-  { label: 'Contactos', to: '/contactos' }
-]
+import { RouterView } from 'vue-router'
+import Navbar from './components/Navbar.vue'
+import Footer from './components/Footer.vue'
 </script>
 
 <template>
-  <header>
-    <div class="logo">Mercado Ñuble Digital</div>
-
-    <nav aria-label="Navegación principal">
-      <RouterLink
-        v-for="item in menu"
-        :key="item.to"
-        :to="item.to"
-        exact-active-class="active"
-      >
-        {{ item.label }}
-      </RouterLink>
-    </nav>
-  </header>
+  <Navbar />
 
   <main>
     <RouterView />
   </main>
+
+  <Footer />
 </template>

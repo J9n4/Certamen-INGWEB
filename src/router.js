@@ -1,14 +1,14 @@
 import { createRouter, createWebHistory } from 'vue-router'
-import Inicio from './components/inicio.vue'
-import Productos from './components/productos.vue'
-import Productores from './components/productores.vue'
-import Contactos from './components/contactos.vue'
+import InicioView from './views/InicioView.vue'
+import ProductosView from './views/ProductosView.vue'
+import ProductoresView from './views/ProductoresView.vue'
+import ContactosView from './views/ContactosView.vue'
 
 const routes = [
-  { path: '/', name: 'inicio', component: Inicio },
-  { path: '/productos', name: 'productos', component: Productos },
-  { path: '/productores', name: 'productores', component: Productores },
-  { path: '/contactos', name: 'contactos', component: Contactos }
+  { path: '/', name: 'inicio', component: InicioView },
+  { path: '/productos', name: 'productos', component: ProductosView },
+  { path: '/productores', name: 'productores', component: ProductoresView },
+  { path: '/contactos', name: 'contactos', component: ContactosView }
 ]
 
 const router = createRouter({
